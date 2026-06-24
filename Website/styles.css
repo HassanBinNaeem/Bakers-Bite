@@ -1,0 +1,1329 @@
+body {
+    font-family: 'CustomFont', serif;
+    background-color: #f7f7f7;
+}
+
+
+.text-justify {
+    text-align: justify;
+}
+
+.hero-section h1 {
+    color: #174628;
+}
+
+/* Custom Navbar Background */
+.custom-navbar {
+    background-color: #044c48;
+    /* Navbar background color */
+}
+
+/* Navbar Links */
+.custom-navbar .navbar-nav .nav-link {
+    color: #FC9B35;
+    /* Text color for navbar links */
+    padding: 8px 12px;
+    /* Adjust padding for better spacing */
+    text-transform: uppercase;
+    /* Capitalize text for a more professional look */
+    letter-spacing: 1px;
+    /* Slightly spaced out letters */
+    font-weight: 500;
+    /* Medium weight */
+    font-size: 1rem;
+    /* Moderate font size for navbar links */
+    transition: color 0.5s ease, background-color 0.5s ease, transform 0.3s ease;
+    /* Smooth transition for hover effect */
+    border-radius: 4px;
+    /* Slight rounding for navbar links */
+}
+
+/* Navbar Links Hover Effect */
+.custom-navbar .navbar-nav .nav-link:hover {
+    color: #fff;
+    /* Change text color to white */
+    background-color: #FCB416;
+    /* Set background color to FCB416 on hover */
+    transform: scale(1.05);
+    /* Slight zoom effect */
+    cursor: pointer;
+    /* Change cursor to pointer */
+}
+
+/* Navbar Brand */
+.custom-navbar .navbar-brand {
+    color: #FC9B35;
+    /* Text color for the brand */
+    font-size: 1.2rem;
+    /* Reduced font size for brand */
+    font-weight: bold;
+    /* Bold for brand name */
+    transition: color 0.5s ease;
+    /* Smooth transition for brand color */
+}
+
+/* Navbar Brand Hover Effect */
+.custom-navbar .navbar-brand:hover {
+    color: #fff;
+    /* Change brand text color to white on hover */
+    background-color: #FCB416;
+    /* Set background color on hover */
+    padding: 4px 8px;
+    /* Added padding for hover effect */
+    border-radius: 4px;
+    /* Rounded corners for brand on hover */
+}
+
+/* Navbar Toggler Icon */
+.custom-navbar .navbar-toggler-icon {
+    background-color: #FC9B35;
+    /* Toggler icon color */
+    transition: background-color 0.3s ease;
+    /* Smooth transition for icon color */
+}
+
+/* Navbar Toggler Icon Hover */
+.custom-navbar .navbar-toggler-icon:hover {
+    background-color: #fff;
+    /* Change icon color to white on hover */
+}
+
+/* Search bar */
+.search-icon {
+    color: #044c48;
+}
+.search-bar {
+    background-color: #FC9B35;
+}
+.search-bar input {
+    border: none;
+    border-radius: 50px;
+}
+.search-bar .btn {
+    border-radius: 50px;
+}
+
+/* "Clear Filter" button with icon */
+#clear-filter {
+    background-color: transparent;
+    color: #044c48;
+    border: none;
+    padding: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+#clear-filter:hover {
+    color: #FC9B35;
+    background-color: #044c48;
+}
+
+#clear-filter:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+}
+
+#search-input {
+    color: #044c48;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+#search-input::placeholder {
+    color: #044c48; 
+}
+
+#search-input:focus {
+    outline: none; /* Removes the default outline */
+    box-shadow: 0 0 5px rgba(0, 76, 72, 0.6); /* Example: custom greenish glow */
+}
+/* Product Display Section */
+.product-display {
+    display: flex;
+    justify-content: flex-start; /* Align the product display to the left */
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+/* Product Container for Filtered Products */
+.product-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: flex-start; /* Ensures items start from the left side */
+}
+
+/* Visitor Counter (No Hover Effects) */
+.text-light {
+    color: #FC9B35 !important;
+    /* Visitor counter text color */
+    font-size: 0.9rem;
+    /* Smaller font size for the visitor counter */
+    transition: color 0.5s ease;
+    /* Smooth transition for color */
+}
+
+
+
+
+#mobile-menu {
+    width: 250px;
+    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.5);
+    display: none;
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    background: #f7f2e9;
+    z-index: 1000;
+}
+
+#sidebar-icon button {
+    background-color: #174628;
+    color: #ffffff;
+}
+
+/* hide
+.carousel-inner img {
+    height:700px;
+   object-fit: cover;
+   width: 100%;
+}
+*/
+/* header-specialties */
+.header-specialties {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    /* Adjusts spacing between image and text */
+}
+
+.header-image {
+    width: 50px;
+    /* Adjust size as needed */
+    height: auto;
+}
+
+.header-title {
+    font-size: 2em;
+    /* Adjust text size as needed */
+    margin: 0;
+}
+
+/* Product Card */
+
+.card-price {
+    font-size: 1.1em;
+}
+
+.modal-header .close-modal-icon {
+    font-size: 1.5em;
+    cursor: pointer;
+    margin-left: auto;
+    color: #044c48;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.modal-header .close-modal-icon:hover {
+    color: #feb415;
+    transform: scale(1.2);
+}
+
+/* Hover and Zoom-in Effect */
+
+.product-card {
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+    overflow: hidden;
+    cursor: pointer;
+    border: 1px solid #094b07;
+    border-radius: 8px;
+}
+
+.product-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    transition: transform 0.6s ease;
+    width: 100%;
+    height: auto;
+}
+
+.product-card:hover img {
+    transform: scale(1.1);
+}
+
+.card-body {
+    text-align: center;
+    padding: 15px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.card-price {
+    font-size: 1.1em;
+    color: #333;
+    margin-top: 10px;
+}
+
+
+
+
+/* Hover Effect for Menu */
+.nav-item .nav-link:hover,
+.nav-item .nav-link.active {
+    color: #ff9800;
+    transition: color 0.3s ease-in-out;
+}
+
+/* Continuous Ticker Styling */
+#ticker {
+    color: #ffffff;
+    background: #222;
+    padding: 5px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+
+
+#logo-block {
+    position: relative;
+}
+
+.btn-orange,
+.btn-green {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+.btn-orange,
+.bg-orange {
+    background-color: #FC9B35;
+    color: #044c48;
+    border: none !important;
+}
+
+.btn-orange:hover,
+.btn-orange:focus,
+.btn-orange:active,
+.btn-orange:visited {
+    background-color: #FC9B35 !important;
+    border: none !important;
+}
+
+.btn-green,
+.bg-green {
+    background-color: #044c48 !important;
+    color: #FC9B35;
+    border: none !important;
+}
+
+.btn-green:hover,
+.btn-green:focus,
+.btn-green:active,
+.btn-green:visited {
+    background-color: #044c48;
+    color: #fff;
+    border: 0 !important;
+}
+
+.text-orange {
+    color: #FC9B35 !important;
+}
+
+.text-green {
+    color: #044c48 !important;
+}
+
+#logo {
+    position: absolute;
+    top: 0px;
+    margin-left: -62px;
+    z-index: 99;
+    width: 125px;
+}
+
+#logo-block #Smiles {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    position: absolute;
+    top: 125px;
+    z-index: 99;
+    font-weight: bold;
+    font-size: 2.5rem;
+    margin-left: -160px;
+    left: 51%;
+    font-family: "Pacifico", cursive;
+    font-weight: bolder;
+    font-style: normal;
+    font-size: 20px;
+    border-radius: 20px;
+    background-color: #044c48;
+    padding: 12px;
+    color: white;
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: lightgray;
+
+}
+
+
+
+#carouselExampleControls .carousel-caption h3 {
+    font-family: sans-serif;
+    font-size: 32px;
+    text-align: left;
+    padding: 15px;
+    /*color: #FC9B35;*/
+    color: #fff;
+    font-weight: bold;
+    line-height: 1;
+    max-width: 500px;
+    Background: rgba(252, 155, 53, 0.6);
+    text-shadow: 1px 1px black;
+
+}
+
+#carouselExampleControls .carousel-item img {
+    max-height: 1000px;
+    opacity: 1;
+}
+
+#btn-res,
+#btn-res:hover,
+#btn-res:focus,
+#btn-res:active,
+#btn-res:visited {
+    border: 0;
+    box-shadow: none;
+}
+
+#btn-res .fa-bars {
+    color: #FC9B35;
+
+}
+
+
+/* Download Mobile app section */
+.custom-section {
+    background-color: #fff;
+    padding: 50px 15px;
+}
+
+.highlight-section {
+    background-color: #044c48;
+    color: #FC9B35;
+    padding: 30px 15px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.highlight-section h1,
+.highlight-section p {
+    color: #FC9B35;
+}
+
+.app-icons img {
+    max-width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+.order-now-btn {
+    background-color: #FC9B35;
+    color: #044c48;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+.order-now-btn:hover {
+    background-color: #f78e20;
+    color: white;
+}
+
+#mobile-mockup {
+    max-width: 300px;
+}
+
+#mobile-mockup img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/* Loading Icon */
+#loadingIcon {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: 5px solid #f78e20;
+    border-top: 5px solid #044c48;
+    animation: spin 1.2s linear infinite;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: -25px;
+}
+
+/* contact us form */
+.contactus {
+    background-image: url("files/images/roll-bg1.jpg");
+    background-size: cover;
+    /*background-repeat:no-repeat;*/
+    background-position: center;
+    background-color: #044c48;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #feb415;
+    padding-top: 0;
+    height: auto;
+}
+
+input,
+textarea {
+    border: 1px solid grey;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.error {
+    color: red;
+    font-size: 0.9em;
+}
+
+.footer {
+    background-color: #333;
+    color: #fff;
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-logo h2 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-logo p {
+    font-size: 0.9rem;
+    color: #ccc;
+}
+
+.footer-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.footer-column h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.footer-column ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-bottom: 0.25rem;
+}
+
+.footer-social a img {
+    width: 24px;
+    margin: 0 0.5rem;
+    filter: brightness(0) invert(1);
+}
+
+/* Copyright */
+.footer-copyright {
+    font-size: 0.8rem;
+    color: #ccc;
+    margin-top: 1rem;
+}
+
+/* Popup and overlay styling */
+#overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+#popup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #044c48;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    z-index: 1000;
+    opacity: 0;
+    animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -60%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* Smooth Rotation */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Adding a Fade-in effect for the loader */
+#loadingIcon {
+    opacity: 0;
+    animation: fadeIn 0.5s forwards, spin 1.2s linear infinite;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Optional: Adding a "shadow" effect to make it more dynamic */
+#loadingIcon::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 15px;
+    height: 15px;
+    background-color: #044c48;
+    border-radius: 50%;
+    animation: bounce 0.8s infinite ease-in-out;
+}
+
+/* Bounce effect for the inner circle */
+@keyframes bounce {
+    0% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+
+    50% {
+        transform: translate(-50%, -50%) scale(1.2);
+    }
+
+    100% {
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+/* CSS END for loading */
+
+
+
+.new {
+    /* From https://css.glass */
+    background: rgba(177, 96, 96, 0.17);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(1.9px);
+    -webkit-backdrop-filter: blur(1.9px);
+    border: 1px solid rgba(177, 96, 96, 0.2);
+}
+
+
+
+.cm-pics ul>li img {
+    width: 70px;
+
+    border: 3px solid #fff;
+    /* Add a border for a professional touch */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    /* Smooth animation */
+}
+
+.cm-pics ul li img:hover {
+    transform: scale(1.2);
+    /* Slight zoom-in effect */
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+    /* Add shadow for emphasis */
+    border-color: #f0a500;
+    /* Optional: change border color on hover */
+}
+
+
+.custom-navbar .navbar-nav .nav-link {
+    font-size: 14px;
+    padding: 6px 10px;
+}
+
+
+.cm-prod .card-price {
+    border: 2px solid #feb415;
+    background-color: #feb415;
+    color: #044c48;
+    border-radius: 13px;
+    width: 150px;
+    margin: 0 auto;
+}
+
+
+
+.modal-header {
+    border-bottom: 0 !important;
+}
+
+.btn-price {
+    border: 2px solid #feb415;
+    background-color: #feb415;
+    color: #044c48;
+    border-radius: 13px;
+    width: 150px;
+    margin: 0;
+    text-align: center;
+}
+
+#cm-infoBox {
+    background: url("files/images/wooden-bg1.jpg") no-repeat fixed center;
+    background-size: cover;
+    color: #f7f7f7;
+}
+
+#cm-infoBox .cm-btn-more {
+    text-align: center;
+}
+
+#cm-infoBox button {
+    background-color: #FC9B35;
+    color: #044c48;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+.cm-scroll-up {
+    width: 30px;
+    height: 30px;
+}
+
+.cm-scroll-up a {
+    display: block;
+}
+
+.cm-footer {
+    position: relative;
+}
+
+.cm-whatsapp {
+    position: fixed;
+    bottom: 30px;
+    left: 30px;
+}
+
+
+
+/* width */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 5px grey;
+    border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #FC9B35;
+    border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #FC9B35;
+}
+
+
+.subscribe-section {
+    position: relative;
+    background: #fff;
+    text-align: center;
+    padding: 50px;
+    overflow: hidden;
+    border-top: 1px solid #f78e20;
+}
+
+.subscribe-section .content {
+    max-width: 500px;
+    margin: 0 auto;
+    z-index: 2;
+    position: relative;
+}
+
+.subscribe-section .content h2 {
+    color: #FC9B35;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.subscribe-section .content p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.subscribe-section form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.subscribe-section form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 70%;
+    outline: none;
+}
+
+.subscribe-section form button {
+    background: #ffc107;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.subscribe-section form button:hover {
+    background: #ffa000;
+}
+
+.subscribe-section .branding {
+    position: absolute;
+    top: 50px;
+    right: 50px;
+    text-align: right;
+    z-index: 2;
+}
+
+.subscribe-section .branding h1 {
+    font-size: 36px;
+    color: #f57224;
+}
+
+.subscribe-section .branding h1 span {
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.subscribe-section .branding img {
+    width: 80px;
+    margin-top: 10px;
+}
+
+.subscribe-section .wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+/* ... */
+
+.subscribe-section {
+    Background: #111 url("files/images/t-low-contrast-linen.png") repeat 0 0;
+}
+
+.subscribe-section .branding {
+    text-align: center;
+    margin-top: 100px;
+    position: unset;
+}
+
+.subscribe-section .wave {
+    top: 0;
+    bottom: auto;
+}
+
+.subscribe-section .content {
+    margin: 30px auto 0px auto;
+}
+
+.subscribe-section .btn-subs {
+    background-color: #FC9B35;
+    color: #044c48;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+.subscribe-section .btn-subs:hover {
+    background-color: #f78e20;
+    color: white;
+}
+
+.subscribe-section .content p {
+    color: #ccc;
+}
+
+/* ... */
+
+#submitBtn {
+    background-color: #FC9B35;
+    color: #044c48;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+}
+
+
+
+/* Chatbox styles */
+
+#whatsapp-chat {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+#whatsapp-chat a {
+    text-decoration: none;
+}
+
+#whatsapp-chat a img {
+    width: 60px;
+    height: 60px;
+}
+
+#auto-reply-chat {
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    z-index: 1000;
+    width: 300px;
+    max-width: 90%;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: none;
+    /* Initially hidden */
+}
+
+#auto-reply-header {
+    background-color: #25d366;
+    color: #fff;
+    padding: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+#auto-reply-content {
+    padding: 10px;
+    font-size: 14px;
+    color: #333;
+}
+
+#close-chat {
+    cursor: pointer;
+    font-size: 12px;
+    color: #fff;
+    position: absolute;
+    top: 5px;
+    right: 10px;
+}
+
+/* Chatbox ends */
+
+.modal-content {
+    border: 4px solid #044c48;
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+}
+
+.modal-title {
+    color: #044c48;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.modal-text {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#navbarNav {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.section {
+    background: #f8f9fa;
+    padding-top: 30px;
+}
+
+.review-card {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #044c48;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.carousel-inner img {
+    max-height: 80px;
+    object-fit: cover;
+}
+
+.review-profile img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.rating-stars input {
+    display: none;
+}
+
+.rating-stars label {
+    font-size: 1.5rem;
+    color: #ddd;
+    cursor: pointer;
+}
+
+.rating-stars input:checked~label,
+.rating-stars input:hover~label {
+    color: #f39c12;
+}
+
+.cm-reviewsCarousel {
+    Background: url("files/images/cake4.jpg") no-repeat center;
+    background-size: cover;
+    border-top: 10px solid #044c48;
+}
+
+
+.cm-reviewsCarousel .cm-revbox {
+    background: rgba(255, 255, 255, 0.6);
+    max-width: 600px;
+}
+
+.cm-reviewsCarousel .cm-revbox .star {
+    color: #FC9B35;
+}
+
+.cm-reviewsCarousel .cm-revbox .fa-quote-left {
+    color: #FC9B35;
+}
+
+.cm-reviewsCarousel .cm-revbox img- {
+    margin: 10px 0;
+}
+
+.cm-reviewsCarousel .cm-revbox img.border {
+    color: #FC9B35;
+}
+
+.cm-reviewsCarousel .carousel-control-prev-icon,
+.cm-reviewsCarousel .carousel-control-next-icon {
+    background-color: #FC9B35;
+}
+
+.cm-reviewsCarousel .carousel-control-next:focus,
+.cm-reviewsCarousel .carousel-control-next:hover,
+.cm-reviewsCarousel .carousel-control-prev:focus,
+.cm-reviewsCarousel .carousel-control-prev:hover {
+    opacity: 1 !important;
+}
+
+.cm-reviewsCarousel .carousel-control-next,
+.cm-reviewsCarousel .carousel-control-prev {
+    opacity: 1 !important;
+}
+
+.cm-reviewsCarousel h2 .fa {
+    font-size: 32px !important;
+}
+
+.cm-qty {
+    max-width: 76px;
+}
+
+
+.cm-cart-login {
+    position: fixed;
+    top: 50%;
+    left: 0;
+    z-index: 9999;
+    margin-top: -35px;
+}
+
+
+.cm-loginModal .btn-orange:hover {
+    color: #000;
+}
+
+.cm-loginModal .modal-content {
+    Background: url("files/images/wed-cake2.jpg") no-repeat center;
+    background-size: cover;
+}
+
+.accordion h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    color: #044c48;
+}
+
+/* 
+
+temporary stop 
+
+#auto-reply-chat{
+    display: none !important;
+}
+
+*/
+
+/* Default styles for banners */
+.header-specialties {
+    display: block; /* Initially visible */
+  }
+  
+  .filtered-banner {
+    display: none; /* Initially visible */
+  }
+  
+  .other-section {
+    display: block; /* Initially visible */
+  }
+  
+  /* Hide banners and non-product sections when filtered */
+  .hidden {
+    display: none !important;
+  }
+
+  
+
+
+
+/*
+-----------------------
+
+MEDIA QUERIES
+
+-----------------------
+*/
+
+
+@media only screen and (min-width: 1200px) {
+    .cm-prod .card-text {
+        min-height: 90px;
+        overflow: hidden;
+    }
+}
+
+@media only screen and (min-width: 578px) {}
+
+@media only screen and (max-width: 1199px) {
+    .cm-pics ul>li img {
+        width: 60px;
+    }
+
+    .cm-prod .card-title {
+        min-height: 50px;
+    }
+
+    .cm-prod .card-text {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    #cm-buttons .fa,
+    #cm-buttons span {
+        font-size: 14px;
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .cm-pics ul>li img {
+        width: 50px;
+    }
+
+}
+
+
+
+@media only screen and (max-width: 768px) {
+
+    #cm-buttons {
+        text-align: right;
+    }
+
+    #logo {
+        left: 0;
+        margin-left: 15px;
+        top: 10px;
+        width: 50px;
+    }
+
+    #sidebar-icon button {
+        display: block;
+    }
+
+    #Smiles {
+        display: none;
+    }
+}
+
+
+
+@media only screen and (max-width: 576px) {
+
+    #carouselExampleControls .carousel-caption h3 {
+        font-size: 21px;
+        padding: 10px;
+    }
+
+    .subscribe-section form input {
+        width: 100%;
+    }
+
+    .cm-VP.btn-group {
+        flex-direction: column;
+        ;
+    }
+
+    .cm-VP.btn-group .btn {
+        margin-bottom: 5px;
+        border-radius: 4px !important;
+    }
+
+    #Smiles {
+        display: none;
+    }
+
+}
+
+
+
+
+@media only screen and (max-width: 400px) {
+
+    #carouselExampleControls .carousel-caption h3 {
+        font-size: 16px;
+    }
+
+    #logo-block #Smiles {
+        font-size: 16px;
+        margin-left: -106px;
+        top: 90px;
+    }
+
+    .cm-pics ul>li img {
+        width: 40px;
+    }
+
+    .app-icons a {
+        height: 52px;
+    }
+
+    .cm-prod .card-text {
+        display: none;
+    }
+
+    .cm-prod .card-title {
+        font-size: 16px;
+    }
+
+    .cm-prod .card-price {
+        font-size: 12px;
+        width: auto;
+        text-wrap: nowrap;
+        display: inline;
+        padding: 3px 5px;
+        margin: 0 auto;
+    }
+
+    #ticker {
+        font-size: 12px;
+    }
+
+    .cm-VP.btn-group .btn {
+        font-size: 12px;
+    }
+
+
+    #Smiles {
+        display: none;
+    }
+
+}
+
+.pacifico-regular {
+    font-weight: bolder;
+    font-style: normal;
+    font-size: 20px;
+    color: white;
+}

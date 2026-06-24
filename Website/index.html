@@ -1,0 +1,2742 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakerz Bite: Your Ultimate Baking Resource | Recipes, Tips, and More</title>
+    <meta name="description"
+        content="Indulge your sweet tooth with Bakerz Bite! Discover mouthwatering recipes, expert baking tips, and culinary inspiration.">
+    <meta name="keywords"
+        content="baking, recipes, desserts, cakes, cookies, pastries, bread, cooking, food, culinary arts, baking tips, food blog">
+
+    <!-- Additional Page Examples -->
+    <!-- For a Recipe Page -->
+    <meta name="recipe-title" content="How to Make the Perfect Chocolate Chip Cookie | Easy Recipe | Bakerz Bite">
+    <meta name="recipe-description"
+        content="Learn how to bake the ultimate chocolate chip cookie with our easy-to-follow recipe. Get ready to indulge!">
+
+    <!-- For a Baking Tips Page -->
+    <meta name="tips-title" content="Baking Tips and Tricks for Beginners | Expert Advice | Bakerz Bite">
+    <meta name="tips-description"
+        content="Master the art of baking with our expert tips and tricks. From measuring ingredients to achieving the perfect bake, we've got you covered.">
+
+    <!-- For a Blog Post -->
+    <meta name="blog-title" content="The Science Behind the Perfect Loaf of Bread | Bakerz Bite">
+    <meta name="blog-description"
+        content="Discover the science behind the perfect loaf of bread. Learn about the role of gluten, fermentation, and baking techniques.">
+    <link href="files/images/favicon.ico" rel="icon" type="image/x-icon" /><!-- Bootstrap 5 CSS -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&amp;display=swap" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" />
+    <!-- toast css cdn -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <!-- toast cdn ends -->
+    <!-- Google Font Cdn -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ga+Maamli&family=Pacifico&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet" />
+
+</head>
+
+<body data-bs-offset="50" data-bs-spy="scroll" data-bs-target=".navbar .footer-logo" onload="fetchitems()" >
+    <!-- Banner -->
+    <header class="" id="logo-block">
+        <section class="container-lg py-3 d-block">
+
+            <div id="cm-buttons">
+                <!-- Visitor Counter -->
+                <button id="cm-visitor-count" class="btn d-inline btn-orange float-md-end" title="Visitor Counter">
+                    <span class="vc d-none d-sm-inline"> Visitor Count: </span>
+                    <span id="visitor-count" class="fw-bold">0</span>
+                </button>
+
+                <button class="btn btn-green ms-1" type="button">
+                    <i class="fa fa-map-marker" aria-hidden="true"></i>
+                    <span class="d-none d-md-inline">Change Location</span>
+                </button>
+
+                <button class="btn btn-green ms-1" type="button">
+                    <i class="fa fa-phone"></i>
+                    <span>021-111-462-662</span>
+                </button>
+
+            </div>
+            <div class="text-center">
+                <img alt="Bakerz Bite Logo" class="img-fluid" id="logo" src="files/images/logo-.png" />
+                <h1 id="Smiles" class="pacifico-regular">Where Smiles are Served Daily</h1>
+            </div>
+        </section>
+    </header>
+    <!-- Carousel Section -->
+
+    <div class="carousel slide" data-bs-ride="carousel" data-pause="none" id="carouselExampleControls">
+        <div class="carousel-inner">
+            <div class="carousel-item active"><img alt="Image 2" class="d-block w-100" src="files/images/1.png" />
+
+            </div>
+
+            <div class="carousel-item"><img alt="Image 3" class="d-block w-100" src="files/images/2.png" />
+
+            </div>
+
+            <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#carouselExampleControls"
+                type="button"><span class="visually-hidden">Previous</span></button><button
+                class="carousel-control-next" data-bs-slide="next" data-bs-target="#carouselExampleControls"
+                type="button"><span class="visually-hidden">Next</span></button>
+        </div>
+    </div>
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-xl navbar-dark custom-navbar sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Bakerz Bite</a>
+            <button id="btn-res" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"
+                class="navbar-toggler" data-bs-target="#navbarNav" data-bs-toggle="collapse" type="button">
+                <i class="fa fa-bars" aria-hidden="true"></i>
+            </button>
+
+            <!-- NAVBAR START -->
+            <!-- this section design by taimoor and abdul naffay -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#section0">About us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section1">Value pack</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section2">Best Seller</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section3">Cakes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section4">Bread & Rusks</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section5">Biscuits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section6">Dessert & Pastry</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section7">Tarts & Cookies</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section8">Gifts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#section9">Merchandise</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+    <!-- NAVBAR END -->
+    <!-- Search Bar -->
+    <div class="container mt-4">
+        <div class="input-group search-bar">
+            <input type="text" class="form-control py-2" id="search-input" placeholder="Search..." aria-label="Search"
+                aria-describedby="search-icon">
+            <button class="btn search-icon" id="search-icon">
+                <i class="bi bi-search"></i>
+            </button>
+            <button id="clear-filter">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+    </div>
+    <!-- Search Bar End-->
+    <!-- Product Sections Our Specialties -->
+    <!-- this is section 1 -->
+
+    <!-- this section design by taimoor -->
+
+    <!-- products section -->
+    <section class="cm-prod container py-5" id="section1">
+        <div class="header-specialties text-center mb-3 banner-section">
+            <img alt="Specialties Image" class="header-image d-block w-100 mb-3 rounded-4" src="files/images/b1.jpeg" />
+        </div>
+
+        <!-- Banner for filtered products -->
+        <div class="filtered-banner text-center mb-4">
+            <!-- Customize banner content here -->
+        </div>
+
+        <!-- Product Cards Row -->
+        <div class="row">
+            <!-- Product Card 1 -->
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3 mb-4" data-category="drinks sponge cake">
+                <div class="card product-card hover-effect">
+                    <img alt="Product 1" class="card-img-top" src="files/images/eight.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Pina Colada Three Milk</h5>
+                        <p class="card-text">Transport yourself to a tropical paradise with...</p>
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal1')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    900</span> Rs. 876</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel1" class="modal fade" id="modal1" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel1">Pina Colada Three Milk</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+                        <div class="modal-body">
+                            <img alt="Product Image" class="img-fluid mb-3" src="files/images/eight.png" />
+                            <p class="modal-text">Experience tropical indulgence with our luxurious Pina Colada Tres Leches Cake. Crafted with the finest ingredients, this delectable treat features a rich, moist sponge cake soaked in a trio of premium milks for unmatched creaminess.
+                                Infused with real pineapple and a hint of coconut cream, each bite delivers a burst of exotic flavor reminiscent of your favorite island escape. Finished with a silky whipped topping and a sprinkle of toasted coconut, this dessert is perfect for celebrating special moments or indulging your sweet tooth.
+                                Pure decadence, made with care and quality you can taste.
+                                </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(876, 'Pina Colada Three Milk', 'modalQty1','files/images/eight.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 900</span> Rs. 876</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3 mb-4" data-category="drinks toffee toffee sauce">
+                <div class="card product-card hover-effect">
+                    <img alt="Product 2" class="card-img-top" src="files/images/eighteen.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Toffee Three Milk</h5>
+                        <p class="card-text">Enjoy the perfect balance of caramel and crunch...</p>
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal2')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1600</span> Rs. 1455</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel2" class="modal fade" id="modal2" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel2">Toffee Three Milk</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+                        <div class="modal-body">
+                            <img alt="Product Image" class="img-fluid mb-3" src="files/images/eighteen.png" />
+                            <p class="modal-text">Indulge in the ultimate dessert experience with our Toffee Tres Leches Cake, a luxurious twist on the classic favorite. Made with the finest ingredients, this moist and tender sponge cake is soaked in a luscious blend of three premium milks, ensuring every bite is irresistibly rich and creamy.
+                                Layered with buttery toffee and finished with a velvety whipped topping, this dessert is crowned with golden caramel drizzle and crunchy toffee bits for a perfect balance of sweetness and texture.
+                                A treat that’s both comforting and elegant, crafted to elevate any occasion.
+                                </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1455, 'Toffee Three Milk', 'modalQty1','files/images/eighteen.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1600</span> Rs. 1455</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3 mb-4" data-category="biscuits chocolate chips">
+                <div class="card product-card hover-effect">
+                    <img alt="Product 3" class="card-img-top" src="files/images/fifteen.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Chip Biscuits</h5>
+                        <p class="card-text">Chips ahoy! A classic chocolate biscuit with loads of chocolate...</p>
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal3')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    700</span> Rs. 550</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel3" class="modal fade" id="modal3" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel3">Chocolate Chip Biscuits</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+                        <div class="modal-body">
+                            <img alt="Product Image" class="img-fluid mb-3" src="files/images/fifteen.png" />
+                            <p class="modal-text">Savor the perfect blend of crisp and chewy with our Chocolate Chip Biscuits, baked to golden perfection using only the finest ingredients. Each biscuit is crafted with premium butter, pure vanilla, and rich brown sugar, creating a buttery, melt-in-your-mouth texture.
+                                Loaded with generous chunks of the finest semi-sweet chocolate, these biscuits strike the perfect balance between sweetness and indulgence. Whether paired with a hot drink or enjoyed on their own, they’re a timeless treat for any occasion.
+                                Handcrafted for those who appreciate quality in every bite.
+                                </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(550, 'Chocolate Chip Biscuits', 'modalQty1','files/images/fifteen.png')">Add to
+                                    Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 700</span> Rs. 550</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="col-6 col-sm-6 col-md-3 col-lg-3 mb-4" data-category="biscuits chocolate chips">
+                <div class="card product-card hover-effect">
+                    <img alt="Product 4" class="card-img-top" src="files/images/twelve1.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Icing Biscuits</h5>
+                        <p class="card-text">The best of traditional bakery biscuits! lorem ipsum...</p>
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal4')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    875</span> Rs. 800</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 4 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel4" class="modal fade" id="modal4" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel4">Chocolate Icing Biscuits</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+                        <div class="modal-body">
+                            <img alt="Product Image" class="img-fluid mb-3" src="files/images/twelve1.png" />
+                            <p class="modal-text">Delight in the ultimate indulgence with our Chocolate Icing Biscuits, a treat that’s as beautiful as it is delicious. Each biscuit is lovingly baked with the finest ingredients, including creamy butter, pure vanilla, and just the right amount of sweetness for a perfectly crisp yet tender texture.
+                                Topped with a smooth, decadent layer of rich chocolate icing made from premium cocoa, these biscuits are a luxurious twist on a classic favorite. Whether shared with loved ones or enjoyed as a personal treat, they’re guaranteed to satisfy your chocolate cravings.
+                                Elegance and quality in every bite.
+                                </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(800, 'Chocolate Icing Biscuits', 'modalQty1','files/images/twelve1.png')">Add to
+                                    Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 875</span> Rs. 800</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Product Sections Cakes -->
+
+    <!-- this is section 2 -->
+    <section class="cm-prod container py-5" id="section2" class="cm-prod">
+        <div class="header-specialties text-center mb-3"><img alt="" class="header-image d-block w-100 mb-3 rounded-4"
+                src="files/images/b2.jpeg" /></div>
+        <div class="row"><!-- Product Card 1 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cakes chocolate cake double fudge cake">
+                <div class="card product-card hover-effect"><img alt="Product 1" class="card-img-top"
+                        src="files/images/first.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Double Fudge Cake</h5>
+
+                        <p class="card-text">A bestseller you don&rsquo;t want to miss! Our classic Double Fudge Cake
+                            consists of a rich chocolate...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal5')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1350</span> Rs. 1100</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel5" class="modal fade" id="modal5" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel5">Double Fudge Cake</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/first.png" />
+                            <p class="modal-text">Indulge in the ultimate chocolate lover’s dream with our Double Fudge Cake, crafted from the finest ingredients for unmatched decadence. This rich, moist cake is made with premium cocoa and velvety chocolate, delivering an intensely deep flavor in every bite.
+                                Layered and topped with smooth, creamy fudge frosting, this dessert is a symphony of chocolate indulgence, perfect for any celebration or simply treating yourself. Finished with a touch of elegance, it’s a show-stopping centerpiece for your dessert table.
+                                Pure decadence, baked to perfection.
+                                </p>
+
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1100, 'Double Fudge Cake', 'modalQty1','files/images/first.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1350</span>
+                                    Rs. 1100</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cakes fudge cake">
+                <div class="card product-card hover-effect"><img alt="Product 2" class="card-img-top"
+                        src="files/images/nineteen.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Special Fudge Cake</h5>
+
+                        <p class="card-text">A special cake for every special occasion! Our Special Fudge Cake has a
+                            rich chocolate fudge...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal6')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1450</span> Rs. 1150</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Modal 2 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel6" class="modal fade" id="modal6" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel6">Special Fudge Cake</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/nineteen.png" />
+                            <p class="modal-text">Treat yourself to our Special Fudge Cake, a luxurious dessert made with only the finest ingredients for an unforgettable experience. This moist, rich cake is baked using premium cocoa and high-quality chocolate, creating a deep, indulgent flavor that melts in your mouth with every bite.
+The cake is generously layered with velvety fudge frosting, adding an extra layer of sweetness and smoothness to this decadent creation. Finished with a sprinkle of chocolate shavings or a drizzle of molten fudge, this cake is perfect for any special occasion or simply as a decadent treat to enjoy.
+Made with love and the finest ingredients, this cake promises pure chocolate bliss.
+</p>
+
+
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1150, 'Special Fudge Cake', 'modalQty1','files/images/nineteen.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through"><span
+                                            class="text-decoration-line-through">Rs. 1450</span>
+                                        Rs. 1150</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cakes nutella cake ">
+                <div class="card product-card hover-effect"><img alt="Product 3" class="card-img-top"
+                        src="files/images/second.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Nutella Cake</h5>
+
+                        <p class="card-text">All good things start with Nutella! This beautiful Nutella Cake starts with
+                            a rich brownie sponge; it is...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal7')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1950</span> Rs. 1500</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel7" class="modal fade" id="modal7" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel7">Nutella Cake</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/second.png" />
+                            <p class="modal-text">Experience the irresistible fusion of chocolate and hazelnut with our Nutella Cake, crafted with the finest ingredients for a truly indulgent treat. This moist, tender cake is infused with rich cocoa and layered with creamy Nutella, creating a harmonious blend of flavors in every bite.
+Each layer is generously spread with silky Nutella frosting and finished with a luscious drizzle of hazelnut-chocolate ganache. Topped with roasted hazelnuts for a delightful crunch, this cake is a luxurious delight for Nutella lovers and dessert enthusiasts alike.
+Decadence and quality, baked to perfection.
+</p>
+
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1500, 'Nutella Cake', 'modalQty1','files/images/second.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1950</span>
+                                    Rs. 1500</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cakes bounty cake ">
+                <div class="card product-card hover-effect"><img alt="Product 4" class="card-img-top"
+                        src="files/images/twentyone.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Bounty Cake</h5>
+
+                        <p class="card-text">Indulge in a heavenly delight with our Bounty cake, featuring layers of
+                            moist coconut cake...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal8')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    2200</span> Rs. 1755</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 4 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel8" class="modal fade" id="modal8" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel8">Bounty Cake</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/twentyone.png" />
+                            <p class="modal-text">Take your taste buds on a tropical adventure with our Bounty Cake, inspired by the beloved chocolate bar. Made with the finest ingredients, this indulgent creation features layers of moist, tender cake infused with creamy coconut goodness.
+                                Each layer is generously filled with rich coconut cream and topped with a silky chocolate ganache made from premium cocoa. Finished with a sprinkle of shredded coconut and a drizzle of chocolate, this cake captures the perfect balance of tropical sweetness and chocolate decadence.
+                                A slice of paradise, crafted with care and quality in every bite.
+                                </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1755, 'Bounty Cake', 'modalQty1','files/images/twentyone.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 2200</span>
+                                    Rs. 1755</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- this is section 3 -->
+
+    <!-- this section design by abdul naffay -->
+    <section class="cm-prod container py-5" id="section3" class="cm-prod">
+        <div class="header-specialties text-center mb-3"><img alt="" class="header-image d-block w-100 mb-3 rounded-4"
+                src="files/images/b3.jpeg" /></div>
+
+        <div class="row">
+
+            <!-- Product Card 1 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cakes toffee three milk">
+                <div class="card product-card hover-effect"><img alt="Product 1" class="card-img-top"
+                        src="files/images/cake.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Toffee Three Milk cake</h5>
+
+                        <p class="card-text">Our Three milk cake is loved by all, the trio of of milk soaked n makes it
+                            ...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal9')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1550</span> Rs. 1100</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel9" class="modal fade" id="modal9" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel9">Toffee Three Milk cake</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/cake.png" />
+                            <p class="modal-text">Our Toffee Tres Leches Cake is a luxurious dessert made with the finest ingredients for a truly indulgent experience. This moist cake is soaked in a rich blend of three premium milks—whole milk, evaporated milk, and sweetened condensed milk—creating a creamy, melt-in-your-mouth texture.
+                                Infused with a decadent toffee sauce made from premium butter, brown sugar, and golden syrup, the cake is further elevated with a smooth, velvety whipped cream topping. Topped with crunchy toffee bits for a satisfying finish, every bite delivers the perfect balance of sweet, creamy, and buttery goodness.
+                                Made with care and the highest-quality ingredients, this cake is perfect for any celebration or as a special treat to enjoy any time.
+                                </p>
+
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1100, 'Toffee Three Milk Cake', 'modalQty1','files/images/cake.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1550</span>
+                                    Rs. 1100</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cakes fudge cake">
+                <div class="card product-card hover-effect"><img alt="Product 2" class="card-img-top"
+                        src="files/images/nineteen.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Special Fudge Cake</h5>
+
+                        <p class="card-text">A special cake for every special occasion! Our Special Fudge Cake has a
+                            rich chocolate fudge...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal10')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1650</span> Rs. 1150</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel10" class="modal fade" id="modal10" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel10">Special Fudge Cake</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/nineteen.png" />
+                            <p class="modal-text">Treat yourself to our Special Fudge Cake, a luxurious dessert made with only the finest ingredients for an unforgettable experience. This moist, rich cake is baked using premium cocoa and high-quality chocolate, creating a deep, indulgent flavor that melts in your mouth with every bite.
+                                The cake is generously layered with velvety fudge frosting, adding an extra layer of sweetness and smoothness to this decadent creation. Finished with a sprinkle of chocolate shavings or a drizzle of molten fudge, this cake is perfect for any special occasion or simply as a decadent treat to enjoy.
+                                Made with love and the finest ingredients, this cake promises pure chocolate bliss.</p>
+
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1150, 'Special Fudge Cake', 'modalQty1','files/images/nineteen.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through"><span
+                                            class="text-decoration-line-through">Rs. 1650</span>
+                                        Rs. 1150</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cakes nutella cake">
+                <div class="card product-card hover-effect"><img alt="Product 3" class="card-img-top"
+                        src="files/images/second.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Nutella Cake</h5>
+
+                        <p class="card-text">All good things start with Nutella! This beautiful Nutella Cake starts with
+                            a rich brownie sponge; it is...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal11')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1850</span> Rs. 1150</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel11" class="modal fade" id="modal11" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel11">Nutella Cake</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/second.png" />
+                            <p class="modal-text">Experience the irresistible fusion of chocolate and hazelnut with our Nutella Cake, crafted with the finest ingredients for a truly indulgent treat. This moist, tender cake is infused with rich cocoa and layered with creamy Nutella, creating a harmonious blend of flavors in every bite. Each layer is generously spread with silky Nutella frosting and finished with a luscious drizzle of hazelnut-chocolate ganache. Topped with roasted hazelnuts for a delightful crunch, this cake is a luxurious delight for Nutella lovers and dessert enthusiasts alike. Decadence and quality, baked to perfection.
+
+                            </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1150, 'Nutella Cake', 'modalQty1','files/images/second.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1850</span>
+                                    Rs. 1150</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cakes bounty cake">
+                <div class="card product-card hover-effect"><img alt="Product 4" class="card-img-top"
+                        src="files/images/twentyone.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Bounty Cake</h5>
+
+                        <p class="card-text">Indulge in a heavenly delight with our Bounty cake, featuring layers of
+                            moist coconut cake...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal12')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    2000</span> Rs. 1399</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 4 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel12" class="modal fade" id="modal12" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel12">Bounty Cake</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/twentyone.png" />
+                            <p class="modal-text">Take your taste buds on a tropical adventure with our Bounty Cake, inspired by the beloved chocolate bar. Made with the finest ingredients, this indulgent creation features layers of moist, tender cake infused with creamy coconut goodness. Each layer is generously filled with rich coconut cream and topped with a silky chocolate ganache made from premium cocoa. Finished with a sprinkle of shredded coconut and a drizzle of chocolate, this cake captures the perfect balance of tropical sweetness and chocolate decadence. A slice of paradise, crafted with care and quality in every bite.
+
+                            </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1445, 'Bounty Cake', 'modalQty1','files/images/twentyone.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1700</span>
+                                    Rs. 1445</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- this is section 4 -->
+    <section class="cm-prod container py-5" id="section4" class="cm-prod">
+        <div class="header-specialties text-center mb-3"><img alt="" class="header-image d-block w-100 mb-3 rounded-4"
+                src="files/images/b4.jpeg" /></div>
+
+        <div class="row">
+            <!-- Product Card 1 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="bread french bread ">
+                <div class="card product-card hover-effect"><img alt="Product 1" class="card-img-top"
+                        src="files/images/bread.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">French Bread</h5>
+
+                        <p class="card-text">French bread is made with a special process which gives it a crusty top and
+                            a soft inside...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal13')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    450</span> Rs. 300</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel13" class="modal fade" id="modal13" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel13">French Bread</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/bread.png" />
+                            <p class="modal-text">Crafted with the finest ingredients, our French bread is a true testament to the art of baking. We start with premium French flour, known for its delicate texture and rich flavor. A touch of sea salt enhances its taste, while pure, naturally sourced yeast ensures perfect fermentation for that light, airy crumb. Slowly kneaded and left to rise at the ideal temperature, each loaf is baked to golden perfection, with a crisp, crackling crust and a soft, tender inside. Experience the true essence of French baking with every bite—perfect for any meal or enjoyed on its own.</p>
+
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(300, 'French Bread', 'modalQty1','files/images/bread.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 450</span> Rs.
+                                    300</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="bread garlic bread">
+                <div class="card product-card hover-effect"><img alt="Product 2" class="card-img-top"
+                        src="files/images/bread1.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Garlic Bread</h5>
+
+                        <p class="card-text">Garlic Bread
+                            Our garlic bread is great for dinners, all you need is a toast and they are ready...</p>
+
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal14')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    550</span> Rs. 360</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel14" class="modal fade" id="modal14" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel14">Garlic Bread</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/bread1.png" />
+                            <p class="modal-text">Made with the finest ingredients, our garlic bread is a perfect blend of aromatic flavors and unbeatable freshness. We start with our signature French bread, baked to golden perfection, and then generously coat it with a rich, house-made garlic butter, crafted from the finest unsalted butter, freshly minced garlic, and a hint of aromatic herbs. Each loaf is then toasted to a perfect crisp, creating a satisfying crunch with every bite. The result is a savory, indulgent treat with a warm, garlic-infused richness that will leave you coming back for more.</p>
+
+                            <div class="cm-VP btn-group btn-group-sm" role="group"
+                                aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(360, 'Garlic Bread', 'modalQty1','files/images/bread1.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 550</span>
+                                    Rs.360</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="bread focaccia sandwich bread">
+                <div class="card product-card hover-effect"><img alt="Product 3" class="card-img-top"
+                        src="files/images/bread3.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Focaccia Sandwich Bread</h5>
+
+                        <p class="card-text">Focaccia is a flat Italian bread, topped with olives, sea salt and garlic.
+                            It is excellent for baking...</p>
+
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal15')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    400</span> Rs.280</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel15" class="modal fade" id="modal15" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel15">Focaccia Sandwich Bread</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/bread3.png" />
+                            <p class="modal-text">Crafted with the finest ingredients, our Focaccia Sandwich Bread offers the perfect balance of soft, airy texture and rich, savory flavor. Made from high-quality Italian flour, pure olive oil, and a pinch of sea salt, this bread is infused with a light rosemary aroma that complements any filling. Its golden, slightly crispy crust encases a tender, moist interior, making it the ideal foundation for your favorite sandwich creations. Each loaf is baked to perfection, ensuring a satisfying bite every time, whether enjoyed as part of a hearty sandwich or on its own.</p>
+
+                            <div class="cm-VP btn-group btn-group-sm" role="group"
+                                aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(280, 'Focaccia Sandwich Bread', 'modalQty1','files/images/bread3.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 400</span> Rs.
+                                    280</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="bread italian artisan bread">
+                <div class="card product-card hover-effect"><img alt="Product 4" class="card-img-top"
+                        src="files/images/bread4.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Italian Artisan Bread</h5>
+
+                        <p class="card-text">ndulge in the authentic and traditional flavors of Italy with our
+                            handcrafted artisan focaccia...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal16')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    650</span> Rs. 450</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 4 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel16" class="modal fade" id="modal16" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel16">Italian Artisan Bread</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/bread4.png" />
+                            <p class="modal-text">Made with the finest ingredients, our Italian Artisan Bread is a true celebration of traditional baking. We begin with premium Italian flour, known for its exceptional quality and light, airy texture. Natural yeast and a slow fermentation process develop deep, complex flavors, while extra virgin olive oil adds a subtle richness. The bread is shaped by hand and baked in small batches, resulting in a beautifully golden, crusty exterior and a soft, open crumb. With each slice, experience the authentic taste of Italy—perfect on its own, or as an accompaniment to your favorite dishes.</p>
+
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1125, 'Italian Artisan Bread', 'modalQty1','files/images/bread4.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1250</span>
+                                    Rs. 1125</button>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- this is section 5 -->
+    <section class="cm-prod container py-5" id="section5" class="cm-prod">
+        <div class="header-specialties text-center mb-3"><img alt="" class="header-image d-block w-100 mb-3 rounded-4"
+                src="files/images/b5.jpeg" /></div>
+
+        <div class="row">
+
+            <!-- Product Card 1 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="biscuits chocolate chip biscuit ">
+                <div class="card product-card hover-effect"><img alt="Product 17" class="card-img-top"
+                        src="files/images/biscuit1.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Chip Biscuits</h5>
+
+                        <p class="card-text">Chips ahoy! A classic chocolate biscuit with loads of chocolate chip...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal17')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    700</span> Rs. 550</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel17" class="modal fade" id="modal17" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel17">Chocolate Chip Biscuits</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/biscuit1.png" />
+                            <p class="modal-text">Savor the perfect blend of crisp and chewy with our Chocolate Chip Biscuits, baked to golden perfection using only the finest ingredients. Each biscuit is crafted with premium butter, pure vanilla, and rich brown sugar, creating a buttery, melt-in-your-mouth texture. Loaded with generous chunks of the finest semi-sweet chocolate, these biscuits strike the perfect balance between sweetness and indulgence. Whether paired with a hot drink or enjoyed on their own, they’re a timeless treat for any occasion. Handcrafted for those who appreciate quality in every bite.</p>
+
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(550, 'Chocolate Chip Biscuits', 'modalQty1','files/images/biscuit1.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 700</span> Rs.
+                                    550</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="biscuits chocolate sesame biscuit">
+                <div class="card product-card hover-effect"><img alt="Product 2" class="card-img-top"
+                        src="files/images/biscuit22.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Sesame Biscuits</h5>
+
+                        <p class="card-text">Hello chicky! A crunchy chocolate biscuit studded with lots of sesame seeds
+                            that’s reminiscent...</p>
+
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal18')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    700</span> Rs. 570</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel18" class="modal fade" id="modal18" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel18">Chocolate Sesame Biscuits</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/biscuit22.png" />
+                            <p class="modal-text">Crafted with the finest ingredients, our Chocolate Sesame Biscuits offer a delightful combination of indulgent chocolate and nutty sesame seeds. We start with premium cocoa and pure chocolate, blended with the finest butter for a rich, melt-in-your-mouth texture. Toasted sesame seeds add a crunchy contrast, enhancing the biscuit’s flavor with their subtle earthy sweetness. Carefully baked to golden perfection, these biscuits are the ideal balance of decadent and light—perfect for pairing with a warm cup of tea or enjoyed as a sweet treat on their own.
+                            </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(570, 'Chocolate Sesame Biscuits', 'modalQty1','files/images/biscuit22.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 700</span> Rs.
+                                    570</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="biscuits nan khatai">
+                <div class="card product-card hover-effect"><img alt="Product 3" class="card-img-top"
+                        src="files/images/biscuit3.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Nan Khatai</h5>
+
+                        <p class="card-text">Made with Nestle butter, delicate bite full of almonds to remind you of the
+                            famous lahori nan...</p>
+
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal19')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    800</span> Rs. 699</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel19" class="modal fade" id="modal19" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel19">Nan Khatai</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/biscuit3.png" />
+                            <p class="modal-text">Made with the finest ingredients, our Nan Khatai is a timeless treat that embodies the essence of authentic baking. We start with premium, all-purpose flour, a hint of semolina for added texture, and the finest butter for a rich, melt-in-your-mouth flavor. A delicate blend of cardamom and a touch of rose water infuses each biscuit with a subtle, aromatic sweetness. These buttery, crumbly cookies are then gently baked to a perfect golden hue, offering a delicate balance of sweetness and warmth. Enjoy the comforting taste of this traditional treat, perfect with a cup of tea or as a delightful snack.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(699, 'Nan Khatai', 'modalQty1','files/images/biscuit3.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 800</span> Rs.
+                                    699</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="biscuits jam jollies">
+                <div class="card product-card hover-effect"><img alt="Product 4" class="card-img-top"
+                        src="files/images/biscuit4.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Jam Jollies</h5>
+
+                        <p class="card-text">Our vanilla biscuit filled with delicious strawberry jam with cream ...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal20')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    350</span> Rs. 180</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 4 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel20" class="modal fade" id="modal20" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel20">Jam Jollies</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/biscuit4.png" />
+                            <p class="modal-text">Crafted with the finest ingredients, our Jam Jollies are a delightful combination of buttery, melt-in-your-mouth shortbread and vibrant, fruit-filled sweetness. We begin with premium butter and the finest flour to create a tender, golden base. A rich layer of high-quality fruit jam, made from the freshest seasonal fruits, is then carefully placed in the center, offering a burst of natural sweetness with every bite. Each cookie is lovingly baked to perfection, resulting in a delicate, crumbly texture that pairs beautifully with the bright, tangy jam. These delicious treats are perfect for any occasion or as a sweet indulgence throughout the day.
+                            </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(180, 'Jam Jollies', 'modalQty1','files/images/biscuit4.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 350</span> Rs.
+                                    180</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- this is section 6    -->
+    <section class="cm-prod container py-5" id="section6" class="cm-prod">
+        <div class="header-specialties text-center mb-3"><img alt="" class="header-image d-block w-100 mb-3 rounded-4"
+                src="files/images/b6.png" /></div>
+
+        <div class="row">
+            <!-- Product Card 1 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="chocolate pastry">
+                <div class="card product-card hover-effect"><img alt="Product 17" class="card-img-top"
+                        src="files/images/pastry1.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Mini Classic Chocolate </h5>
+
+                        <p class="card-text">Our light choux pastry filled with our chocolate...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal21')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    599</span> Rs. 399</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel21" class="modal fade" id="modal21" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel21">Mini Classic Chocolate Eclairs</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/pastry1.png" />
+                            <p class="modal-text">Made with the finest ingredients, our Mini Classic Chocolate cookies offer the perfect balance of rich, smooth chocolate and delicate texture. We use premium cocoa and the finest dark chocolate, combined with high-quality butter and a touch of vanilla for a deep, indulgent flavor. Each mini cookie is carefully baked to perfection, with a crisp exterior that gives way to a soft, chewy center. The result is a little bite of chocolate heaven, perfect for satisfying any sweet craving. Ideal for sharing or enjoying on your own, these mini delights are a timeless treat for chocolate lovers.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(399, 'Mini Classic Chocolate Eclairs', 'modalQty1','files/images/pastry1.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 599</span> Rs.
+                                    399</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="roll swiss roll">
+                <div class="card product-card hover-effect"><img alt="Product 2" class="card-img-top"
+                        src="files/images/pastry2.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Swiss Roll</h5>
+
+                        <p class="card-text">Fudge lovers delight! A mini version of our iconic chocolate...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal22')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    400</span> Rs. 289</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel22" class="modal fade" id="modal22" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel22">Chocolate Swiss Roll</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/pastry2.png" />
+                            <p class="modal-text">Crafted with the finest ingredients, our Chocolate Swiss Roll is a decadent treat that promises a perfect balance of richness and lightness. We begin with premium cocoa to create a soft, airy sponge cake, delicately rolled to preserve its melt-in-your-mouth texture. Filled with a velvety smooth chocolate ganache made from the finest dark chocolate and fresh cream, each bite offers a luxurious, creamy experience. The roll is elegantly finished with a dusting of cocoa powder for an extra touch of indulgence. Whether enjoyed as a special dessert or a delightful afternoon treat, our Chocolate Swiss Roll is a true chocolate lover's dream.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(289, 'Chocolate Swiss Roll', 'modalQty1','files/images/pastry2.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 400</span> Rs.
+                                    289</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="pastry chocolate ball">
+                <div class="card product-card hover-effect"><img alt="Product 3" class="card-img-top"
+                        src="files/images/pastry3.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Ball</h5>
+
+                        <p class="card-text">Fudge lovers delight! A mini version of our iconic chocolate...</p>
+
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal23')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    399</span> Rs. 299</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel23" class="modal fade" id="modal23" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel23">Chocolate Ball</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/pastry3.png" />
+                            <p class="modal-text">Made with the finest ingredients, our Chocolate Ball is the ultimate indulgence for chocolate lovers. We start with the highest-quality dark and milk chocolates, expertly blended to create a smooth, velvety coating. Inside, a rich and creamy ganache filling made from fresh cream and premium cocoa creates a delightful contrast in texture and flavor. Each chocolate ball is carefully hand-crafted to ensure the perfect balance of sweetness and decadence in every bite. Finished with a delicate dusting of cocoa or a sprinkle of chopped nuts, this luxurious treat is perfect for any occasion or simply as a sweet escape during the day.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(299, 'Chocolate Ball', 'modalQty1','files/images/pastry3.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 399</span> Rs.
+                                    299</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 4 -->
+
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="donuts nutella donuts">
+                <div class="card product-card hover-effect"><img alt="Product 4" class="card-img-top"
+                        src="files/images/pastry4.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Nutella Surprise Donut</h5>
+
+                        <p class="card-text">Donut
+                            Surprise, surprise! It going to be a good one...</p>
+
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal24')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    999</span> Rs. 750</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 4 -->
+
+            <div aria-hidden="true" aria-labelledby="productModalLabel24" class="modal fade" id="modal24" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel24">Nutella Surprise Donut</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/pastry4.png" />
+                            <p class="modal-text">Crafted with the finest ingredients, our Nutella Surprise Donut offers a perfect fusion of soft, fluffy dough and indulgent hazelnut chocolate goodness. We start with premium flour and the finest butter to create a light, airy donut, fried to golden perfection for a crisp outer layer. Inside, a generous filling of creamy, luxurious Nutella surprises with each bite, offering the rich, smooth taste of hazelnuts and chocolate. Topped with a dusting of powdered sugar for an extra touch of sweetness, this donut is a heavenly treat for Nutella lovers and donut enthusiasts alike.
+                            </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(750, 'Nutella Surprise Donut', 'modalQty1','files/images/pastry4.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 999</span> Rs.
+                                    750</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- this is section 7      -->
+    <section class="cm-prod container py-5" id="section7" class="cm-prod">
+        <div class="header-specialties text-center mb-3"><img alt="" class="header-image d-block w-100 mb-3 rounded-4"
+                src="files/images/b7.jpeg" /></div>
+
+        <div class="row">
+            <!-- Product Card 1 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cookies">
+                <div class="card product-card hover-effect"><img alt="Product 17" class="card-img-top"
+                        src="files/images/tarts1.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Tart</h5>
+
+                        <p class="card-text">Chocolate pastry topped with rich chocolate cream and fudge sauce.....</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal25')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    200</span> Rs.150</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel25" class="modal fade" id="modal25" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel25">Chocolate Tart</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/tarts1.png" />
+                            <p class="modal-text">Indulge in our luxurious chocolate tart, crafted with the finest
+                                ingredients. A buttery, flaky crust encases a rich, velvety chocolate filling, made with
+                                premium cocoa and real cream. Perfectly balanced for a decadent treat.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(150, 'Chocolate Tart', 'modalQty1','files/images/tarts1.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 200</span> Rs.
+                                    150</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cookies oatmeal raisin cookie">
+                <div class="card product-card hover-effect"><img alt="Product 2" class="card-img-top"
+                        src="files/images/tarts5.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Oatmeal Raisin Cookie</h5>
+
+                        <p class="card-text">Blend of wholesome goodness, oats and juicy raisins, creating a perfect...
+                        </p>
+
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal26')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    550</span> Rs. 499</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel26" class="modal fade" id="modal26" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel26">Oatmeal Raisin Cookie</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/tarts5.png" />
+                            <p class="modal-text">Savor the perfect blend of wholesome oats and sweet raisins in our
+                                oatmeal raisin cookie, made with premium ingredients for a soft, chewy texture and
+                                irresistible flavor. A classic treat, baked to perfection.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(499, 'Oatmeal Raisin Cookie', 'modalQty1','files/images/tarts5.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 550</span> Rs.
+                                    499</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cookies caramel">
+                <div class="card product-card hover-effect"><img alt="Product 3" class="card-img-top"
+                        src="files/images/tarts6.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Salted Caramel</h5>
+
+                        <p class="card-text">Chocolate shortbread layered with salted caramel and a chocolate...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal27')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    699</span> Rs. 499</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel27" class="modal fade" id="modal27" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel23">Salted Caramel</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/tarts6.png" />
+                            <p class="modal-text">Experience the perfect balance of sweet and salty with our salted
+                                caramel, crafted from rich butter, velvety cream, and a hint of sea salt for a truly
+                                indulgent flavor. Pure, premium ingredients in every bite.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(499, 'Salted Caramel', 'modalQty1','files/images/tarts6.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 699</span> Rs.
+                                    499</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="cookies bunty cookie">
+                <div class="card product-card hover-effect"><img alt="Product 4" class="card-img-top"
+                        src="files/images/tarts3.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Bunty Cookie</h5>
+
+                        <p class="card-text">
+                            Indulge in the irresistible decadence of our Chocolate Bunty Cookie....</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal28')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    650</span> Rs. 600</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Modal 4 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel28" class="modal fade" id="modal28" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel28">Chocolate Bunty Cookie</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/tarts3.png" />
+                            <p class="modal-text">Delight in our chocolate bounty cake, made with rich, decadent
+                                chocolate, fresh coconut, and the finest ingredients for a moist, indulgent treat. A
+                                perfect fusion of flavors in every bite.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(600, 'Chocolate Bunty Cookie', 'modalQty1','files/images/tarts3.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 650</span> Rs.
+                                    600</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <br>
+    <!-- this is section 8 -->
+    <section class="cm-prod container py-5" id="section8" class="cm-prod">
+        <div class="header-specialties text-center mb-3"><img alt="" class="header-image d-block w-100 mb-3 rounded-4"
+                src="files/images/b8.png" /></div>
+        <div class="row">
+
+            <!-- Product Card 1 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="gifts tarts">
+                <div class="card product-card hover-effect"><img alt="Product 17" class="card-img-top"
+                        src="files/images/gift1.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Tarts Gift Box</h5>
+
+                        <p class="card-text">Pack of 4 tarts of your own choice...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal29')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1200</span> Rs. 999</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel29" class="modal fade" id="modal29" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel29">Tarts Gift Box</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/gift1.png" />
+                            <p class="modal-text">Indulge in our <span style="font-style: italic;">Tarts Gift
+                                    Box</span>, crafted with the finest ingredients for a delightful treat. Each box
+                                features a selection of hand-made tarts, made with buttery, flaky crusts and filled with
+                                rich, fresh fruits, velvety creams, and decadent chocolates. Perfect for any occasion,
+                                our tarts are a luxurious and delicious gift that will leave a lasting impression.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(999, 'Tarts Gift Box', 'modalQty1','files/images/gift1.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1200</span>
+                                    Rs. 999</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="gifts cup cakes">
+                <div class="card product-card hover-effect"><img alt="Product 2" class="card-img-top"
+                        src="files/images/gift2.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Mini Cupcakes Gift Box</h5>
+
+                        <p class="card-text">Pack of 12 mini cupcakes of your own choice! ...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal30')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1000</span> Rs. 890</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel30" class="modal fade" id="modal30" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel30">Mini Cupcakes Gift Box</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/gift2.png" />
+                            <p class="modal-text">Our <span style="font-style: italic;">Mini Cupcakes Gift Box </span>is
+                                a delightful assortment of bite-sized treats, made with the finest ingredients. Each
+                                cupcake is crafted with soft, fluffy cake and topped with smooth, velvety frosting in a
+                                variety of decadent flavors. Perfectly sized for gifting, these mini cupcakes are a
+                                sweet and elegant way to celebrate any occasion with a touch of luxury.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(890, 'Mini Cupcakes Gift Box', 'modalQty1','files/images/gift2.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1000</span>
+                                    Rs. 890</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="gifts mix biscuits">
+                <div class="card product-card hover-effect"><img alt="Product 3" class="card-img-top"
+                        src="files/images/gift3.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Mix Biscuits Gift Box</h5>
+
+                        <p class="card-text">1 Kg box of mixed biscuits of your choice!...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal31')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1400</span> Rs. 1299</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel31" class="modal fade" id="modal31" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel31">Mix Biscuits Gift Box</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/gift3.png" />
+                            <p class="modal-text">Our <span style="font-style: italic;">Mix Biscuits Gift Box</span> is
+                                a delightful collection of freshly baked biscuits, made with the finest ingredients.
+                                Each box features a variety of buttery, melt-in-your-mouth treats, including classic
+                                shortbreads, nutty bites, and sweet flavors, all crafted to perfection. Ideal for
+                                gifting, this assortment offers a delicious taste of tradition and quality in every
+                                bite.
+                            </p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1299, 'Mix Biscuits Gift Box', 'modalQty1','files/images/gift3.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1400</span>
+                                    Rs. 1299</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="gifts chocolate bites">
+                <div class="card product-card hover-effect"><img alt="Product 4" class="card-img-top"
+                        src="files/images/gift4.png" />
+                    <div class="card-body">
+                        <h5 class="card-title">Chocolate Bites Gift Box</h5>
+
+                        <p class="card-text">20 Chocolate Bites with a Gift Box...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal32')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1200</span> Rs. 1099</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- Modal 4 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel2832" class="modal fade" id="modal32"
+                tabindex="-1">
+                <div class="modal-dialog new">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel32">Chocolate Bites Gift Box</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/gift4.png" />
+                            <p class="modal-text">Our <span style="font-style: italic;">Chocolate Bites Gift Box</span>
+                                is a luxurious selection of bite-sized chocolate treats, made with the finest
+                                ingredients. Each bite is crafted using rich, high-quality chocolate, creating a perfect
+                                balance of smoothness and sweetness. Ideal for gifting, this box offers a decadent
+                                indulgence that will satisfy every chocolate lover's craving.</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1099, 'Chocolate Bites Gift Box', 'modalQty1','files/images/gift4.png')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1200</span>
+                                    Rs. 1099</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section 9 -->
+    <section class="cm-prod container py-5" id="section9" class="cm-prod">
+        <div class="header-specialties text-center mb-3"><img alt="" class="header-image d-block w-100 mb-3 rounded-4"
+                src="files/images/b9N.jpg" /></div>
+        <div class="row">
+            <!-- Product Card 1 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="merchandise mugs">
+                <div class="card product-card hover-effect"><img alt="Product 17" class="card-img-top"
+                        src="files/images/Merchandize-1.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Branded Mugs</h5>
+
+                        <p class="card-text">Elevate your coffee moments...</p>
+
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal33')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1200</span> Rs. 999</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 1 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel33" class="modal fade" id="modal33" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel33">Branded Mugs</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/Merchandize-1.webp" />
+                            <p class="modal-text">Elevate your coffee moments with our exclusive Bakerz Bite branded
+                                mugs – the perfect blend of style and flavor!</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(999, 'Branded Mugs', 'modalQty1','files/images/Merchandize-1.webp')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1200</span>
+                                    Rs. 999</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="merchandise bags">
+                <div class="card product-card hover-effect"><img alt="Product 2" class="card-img-top"
+                        src="files/images/Merchandize-2.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Branded Bags</h5>
+
+                        <p class="card-text">Carry the essence of freshness with Bakerz Bite branded bags...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal34')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1000</span> Rs. 890</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 2 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel34" class="modal fade" id="modal34" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel34">Branded Bags</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/Merchandize-2.webp" />
+                            <p class="modal-text">Carry the essence of freshness with Bakerz Bite branded bags –
+                                stylish, reusable, and perfect for all your bakery delights!</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(890, 'Branded Bags', 'modalQty1','files/images/Merchandize-2.webp')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1000</span>
+                                    Rs. 890</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="merchandise glasses">
+                <div class="card product-card hover-effect"><img alt="Product 3" class="card-img-top"
+                        src="files/images/Merchandize-3.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Branded Glasses</h5>
+
+                        <p class="card-text">Savor every sip with Bakerz Bite branded glasses...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal35')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1400</span> Rs. 1299</button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 3 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel35" class="modal fade" id="modal35" tabindex="-1">
+                <div class="modal-dialog">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel35">Branded Glasses</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/Merchandize-3.webp" />
+                            <p class="modal-text">Savor every sip with Bakerz Bite branded glasses – elegantly crafted
+                                to enhance your drink and dining experience!</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1299, 'Branded Glasses', 'modalQty1','files/images/Merchandize-3.webp')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1400</span>
+                                    Rs. 1299</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="col-6 col-sm-6 col-lg-3 mb-4" data-category="merchandise tray">
+                <div class="card product-card hover-effect"><img alt="Product 4" class="card-img-top"
+                        src="files/images/Merchandize-4.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Branded Tray</h5>
+
+                        <p class="card-text">Serve your treats in style with Bakerz Bite branded trays...</p>
+
+                        <div class="cm-VP btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                            <button type="button" class="btn btn-green"
+                                onclick="openProductModal('modal36')">View</button>
+                            <button type="button" class="btn btn-orange"><span class="text-decoration-line-through">Rs.
+                                    1200</span> Rs. 1099</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal 4 -->
+            <div aria-hidden="true" aria-labelledby="productModalLabel36" class="modal fade" id="modal36" tabindex="-1">
+                <div class="modal-dialog new">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="productModalLabel36">Branded Tray</h5>
+                            <span aria-label="Close" class="close-modal-icon" data-bs-dismiss="modal">&times;</span>
+                        </div>
+                        <div class="modal-body"><img alt="Product Image" class="img-fluid mb-3"
+                                src="files/images/Merchandize-4.webp" />
+                            <p class="modal-text">Serve your treats in style with Bakerz Bite branded trays – the
+                                perfect blend of elegance and practicality for every occasion!</p>
+                            <div class="btn-group btn-group-sm" role="group" aria-label="Basic mixed styles example">
+                                <button type="button" class="btn btn-green"
+                                    onclick="addTocard(1099, 'Branded Tray', 'modalQty1','files/images/Merchandize-4.webp')">Add to Cart</button>
+                                <button type="button" class="btn btn-orange"><span
+                                        class="text-decoration-line-through">Rs. 1200</span>
+                                    Rs. 1099</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- product section End -->
+    <!-- Download Mobile app section -->
+    <section class="custom-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Mobile Mockup -->
+                <div id="mobile-mockup" class="col-md-6 mb-4 mb-lg-0 text-center mockup mx-auto">
+                    <img src="files/images/m.png" alt="Mobile Mockup" class="img-fluid d-block mx-auto">
+                </div>
+                <!-- Highlighted Section -->
+                <div class="col-md-6">
+                    <div class="highlight-section text-lg-start text-center">
+                        <h1>Download Our Mobile App</h1>
+                        <p class="lead">Elevate your experience by downloading our mobile app for a seamless ordering
+                            experience.</p>
+                        <!-- Profile Icons -->
+                        <div
+                            class="cm-pics d-flex justify-content-center justify-content-lg-start align-items-center my-3">
+                            <ul class="list-group list-group-horizontal list-unstyled">
+                                <li><img src="files/images/feedback-1.png" class="img-flude rounded-circle mx-1"
+                                        alt="User 1"></li>
+                                <li><img src="files/images/feedback-2.jpg" class="img-flude rounded-circle mx-1"
+                                        alt="User 2"></li>
+                                <li><img src="files/images/feedback-3.jpg" class="img-flude rounded-circle mx-1"
+                                        alt="User 3"></li>
+                                <li><img src="files/images/feedback-4.jpg" class="img-flude rounded-circle mx-1"
+                                        alt="User 4"></li>
+                                <li><img src="files/images/feedback-5.jpg" class="img-flude rounded-circle mx-1"
+                                        alt="User 5"></li>
+                            </ul>
+                        </div>
+                        <!-- App Store Buttons -->
+                        <div class="app-icons d-block d-sm-flex justify-content-center justify-content-lg-start my-3">
+                            <a href="#" class="d-block me-sm-2"><img src="files/images/google-play.png"
+                                    alt="Google Play"></a>
+                            <a href="#" class="d-block"><img src="files/images/app-store.png" alt="App Store"></a>
+                        </div>
+                        <!-- Order Now Button -->
+                        <button class="order-now-btn mt-3">Download Now!</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- mobile app section ends -->
+
+    <!-- Customer Reviews start -->
+    <section class="cm-reviewsCarousel pb-3">
+        <div class="container py-5">
+            <h2 class="text-center mb-5 p-4 text-uppercase text-dark fw-bolder">Customer Reviews
+                <small class="d-block text-center fw-light fs-5">what people say</small>
+
+            </h2>
+            <div id="reviewsCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <!-- Review 1 -->
+                    <div class="carousel-item active">
+                        <div class="cm-revbox mx-auto row">
+                            <div class="col-sm-4 bg-white d-flex align-self-center justify-content-center p-5">
+                                <img class="rounded-circle img-fluid- img-thumb border border-4 my-3"
+                                    src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Doe" width="80"
+                                    height="80">
+                            </div>
+                            <div class="col-sm-8 d-flex align-self-center">
+                                <div class="p-3">
+                                    <h4><i class="fa fa-quote-left me-2" aria-hidden="true"></i> John Doe</h5>
+                                        <small class="star">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </small>
+                                        <p class="lead mt-2 lh-1">The pastries here are simply divine! Will definitely
+                                            come back for more.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="carousel-item">
+                        <div class="cm-revbox mx-auto row">
+                            <div class="col-sm-4 bg-white d-flex align-self-center justify-content-center p-5">
+                                <img class="rounded-circle img-fluid- img-thumb border border-4 my-3"
+                                    src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Lee" width="80"
+                                    height="80">
+                            </div>
+                            <div class="col-sm-8 d-flex align-self-center">
+                                <div class="p-3">
+                                    <h4><i class="fa fa-quote-left me-1" aria-hidden="true"></i> Sarah Lee</h5>
+                                        <small class="star">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </small>
+                                        <p class="lead mt-2 lh-1">Lovely place with a cozy ambiance. The chocolate
+                                            croissant was amazing!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="carousel-item">
+                        <div class="cm-revbox mx-auto row">
+                            <div class="col-sm-4 bg-white d-flex align-self-center justify-content-center p-5">
+                                <img class="rounded-circle img-fluid- img-thumb border border-4 my-3"
+                                    src="files/images/man1.jfif" alt="Sarah Lee" width="80" height="80">
+                            </div>
+                            <div class="col-sm-8 d-flex align-self-center">
+                                <div class="p-3">
+                                    <h4><i class="fa fa-quote-left me-1" aria-hidden="true"></i> Robinson Crusoe</h5>
+                                        <small class="star">
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                            <i class="fa fa-star"></i>
+                                        </small>
+                                        <p class="lead mt-2 lh-1">The cupcakes I ordered were fluffy, had a rich
+                                            buttercream frosting that didn't dry out. Highly recommend Bakerz Bite
+                                            bakery.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add more reviews as needed -->
+                </div>
+                <!-- Carousel Controls -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- Customer Reviews ends -->
+
+    <!-- wave subscribe -->
+    <section class="subscribe-section">
+        <div class="container cm-megaphone">
+            <div class="branding">
+                <h1>let’s talk<br> <span>BAKERZ BITE</span></h1>
+                <img src="files/images/megaphone.png" width="100" />
+            </div>
+        </div>
+        <div class="content">
+            <h2>Special Offers & News</h2>
+            <p class="light">Subscribe now for news, promotions, and more delivered right to your inbox</p>
+            <form class="d-flex flex-column d-sm-inline">
+                <input type="email" placeholder="Enter Email Address" required>
+                <button class="btn-subs" type="submit">SUBSCRIBE</button>
+            </form>
+        </div>
+        <div class="wave">
+            <!-- SVG for the yellow wave -->
+            <svg viewBox="0 0 1440 320" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#FC9B35"
+                    d="M0,256L80,229.3C160,203,320,149,480,122.7C640,96,800,96,960,101.3C1120,107,1280,117,1360,122.7L1440,128L1440,0L1360,0C1280,0,1120,0,960,0C800,0,640,0,480,0C320,0,160,0,80,0L0,0Z">
+                </path>
+            </svg>
+        </div>
+    </section>
+    <!-- information section -->
+
+    <!-- this section design by abdulnaffay -->
+    <section id="section0">
+        <div id="cm-infoBox" class="py-5">
+            <div class="aboutusheading">
+                <h1
+                    style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; text-align: center; color: #feb418;">
+                    ABOUT US</h1>
+            </div>
+            <br>
+            <div class="container">
+                <div class="row">
+
+                    <div class="cm-box-inner text-justify cm-box-innner border border-light rounded-3 p-4">
+                        <p>
+                            The brand takes pride in sourcing and using carefully selected ingredients and promises to
+                            bring
+                            freshness and quality to its customers. Bakerz Bite continues to expand and embrace
+                            innovation
+                            in all markets.
+                            <br /><br />
+                            We believe and are dedicated in delivering premium quality products. So we only use real
+                            butter,
+                            cream and unbleached flour. We treat our Customers as our family and will not use any
+                            ingredient
+                            which we will not want to feed ours.
+                        <p>
+                        <div class="collapse" id="collapseExample">
+                            <p>
+                                For a more unique experience, try our Chocolate Three Milk Cake, a dessert that is so
+                                creamy
+                                and
+                                dreamy that it will leave you feeling like you're floating on a cloud. And if you're a
+                                fan
+                                of tangy
+                                treats, our lemon tart is the perfect balance of sweet and sour, making it the ultimate
+                                summer
+                                delight to enjoy at the end of any day!
+                                <br>
+                                <br>
+                                As we gear up for the holy month of Ramadan, we've got an array of iftar items that are
+                                sure
+                                to get
+                                your taste buds tingling.
+                                <br />
+                                <br />
+                                At Bakerz bite, we understand that convenience is key, which is why we offer cake
+                                delivery
+                                in
+                                Karachi. Whether you're celebrating a special occasion or just treating yourself, we'll
+                                deliver our
+                                delicious baked goods right to your doorstep. So what are you waiting for? Order now and
+                                let
+                                the
+                                magic of Bakerz bite elevate your taste!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-3">
+                        <button class="btn btn-primary" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseExample">
+                            Read More
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- information End -->
+
+    <!-- this section design by m.siraj -->
+
+    <!-- Contact Us Section -->
+    <section class="contactus d-flex flex-column align-items-center justify-content-center py-5">
+        <div class="text text-center mb-4">
+            <h2>We'd Love To Hear From You</h2>
+            <br>
+            <h4>QUESTIONS OR COMMENTS? PLEASE SEND US</h4>
+            <h4>A MESSAGE OR CALL THE BAKERY AT 021-111-462-662</h4>
+        </div>
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-md-8 col-lg-6">
+                    <form id="contactForm" novalidate>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="name" placeholder="Name *" required>
+                            <small class="error" id="nameError"></small>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" id="email" placeholder="Email *" required>
+                            <small class="error" id="emailError"></small>
+                        </div>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" id="subject" placeholder="Subject">
+                            <small class="error" id="subjectError"></small>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" id="message" rows="4" placeholder="Message *"
+                                required></textarea>
+                            <small class="error" id="messageError"></small>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" id="submitBtn" class="btn" onclick="sendMail()">Submit</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- END CONTACT US -->
+
+    <!--  Frequently Asked Question FAQ -->
+
+    <div class="accordion py-5" id="accordionExample">
+        <div class="container">
+            <div class="row">
+                <div class="col mb-5">
+                    <h1>Frequently Asked Questions (FAQ's) </h1>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                <b style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">What types of
+                                    baked goods
+                                    do you offer?</b>
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show"
+                            data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Our menu features an extensive array of baked delights, each crafted with care and
+                                high-quality
+                                ingredients. From crusty artisan breads and luscious cakes to buttery pastries, chewy
+                                cookies, and
+                                moist muffins, there’s something to tempt every palate. Additionally, we offer seasonal
+                                treats that
+                                reflect the flavors of the moment, ensuring there’s always something new to discover.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                <b style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Can I customize
+                                    my order,
+                                    such as for cakes or pastries?</b>
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Of course! We specialize in creating custom baked goods tailored to your preferences.
+                                Whether you’re
+                                envisioning a uniquely decorated cake for a special occasion or pastries in specific
+                                flavors, we
+                                love bringing your ideas to life. Share your vision with us, and we’ll make it a
+                                delicious reality.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                <b style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;"> What
+                                    ingredients do you
+                                    use?</b>
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                We prioritize quality above all else, using only premium ingredients like organic flour,
+                                real
+                                butter, and fresh, locally sourced produce. Every bite of our baked goods reflects our
+                                commitment to
+                                excellence and attention to detail.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                <b style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">How far in
+                                    advance should I
+                                    place a custom order?</b>
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                We recommend placing custom orders at least 48 hours in advance. This timeframe gives us
+                                ample
+                                opportunity to craft your order to perfection and ensures that every detail meets your
+                                expectations.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                <b style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Are your
+                                    products free from
+                                    nuts or other allergens?</b>
+                            </button>
+                        </h2>
+                        <div id="collapseFive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                While we take care to minimize cross-contamination, our bakery is not an allergen-free
+                                facility. If
+                                you have specific concerns about allergens, please inform us, and we’ll do our best to
+                                accommodate
+                                your needs safely.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                                <b style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">Can you
+                                    accommodate special
+                                    dietary restrictions?</b>
+                            </button>
+                        </h2>
+                        <div id="collapseSix" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body">
+                                Yes, we are more than happy to work with you to accommodate dietary restrictions.
+                                Whether it’s a
+                                request for gluten-free, vegan, or sugar-free items, let us know when you place your
+                                order so we can
+                                prepare accordingly.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Popup and Overlay -->
+    <div id="overlay"></div>
+    <div id="popup">
+        <h4>Congratulations!</h4>
+        <p>Your message has been sent successfully.</p>
+    </div>
+
+    <!-- modal cart + checkout -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <!-- cart section -->
+                    <section class="bg-white mt-5">
+                        <div class="container">
+                            <div class="row">
+
+                                <div class="col-12">
+
+                                    <h2 class="bg-light px-2">Your Cart</h2>
+                                    <table class="table border align-middle">
+                                        <thead>
+
+                                            <tr>
+                                                <th scope="col">#</th>
+                                                <th scope="col">Thumb</th>
+                                                <th scope="col">Title</th>
+                                                <th scope="col">Quantity</th>
+                                                <th scope="col">Price (Rs.)</th>
+                                                <th scope="col" class="text-end">Delete</th>
+                                            </tr>
+                                        </thead>
+
+                                        <tbody id="parentcart">
+                                            
+
+                                            <!-- <tr>
+                                                <th scope="row">2</th>
+                                                <td>
+                                                    <img class="rounded-circle img-thumb" src="files/images/cake.png"
+                                                        alt="Sarah Lee" width="50" height="50">
+                                                </td>
+                                                <td>Toffee Three Milk cake</td>
+                                                <th scope="col">
+
+                                                    <div class="form-outline" data-mdb-input-init>
+                                                        <form id="cm-qty" name="name">
+                                                            <input type="number" id=""
+                                                                class="form-control p-1 text-center" value="1" />
+                                                        </form>
+                                                    </div>
+                                                </th>
+                                                <td>1100</td>
+                                                <td class="text-end"><button class="btn btn-danger btn-sm"><i
+                                                            class="fa fa-trash" aria-hidden="true"></i></button></td>
+                                            </tr> -->
+
+                                            
+                                        </tbody>
+                                    </table>
+                                    <table class="table border align-middle">
+                                        <tr>
+                                            <th scope="row"></th>
+                                           <td class="fw-bold text-center" id="grandtotal">00.00 PKR</td>
+                                           
+                                        </tr> 
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- cart section -->
+                    <!-- cart section -->
+                    <section class="bg-white py-5">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-12 mb-4">
+                                    <div class="d-block text-end">
+                                        <button class="btn btn-orange text-uppercase lead" data-bs-toggle="collapse"
+                                            data-bs-target="#checkout-toggle">&nbsp; Continue to checkout
+                                            &nbsp;</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="container">
+                            <div class="row collapse" id="checkout-toggle">
+                                <div class="col-md-7 col-lg-8">
+                                    <h2 class="bg-light px-2">Delivery</h2>
+                                    <form class="needs-validation mt-3" novalidate>
+                                        <div class="row g-3">
+                                            <div class="col-sm-6">
+                                                <label for="firstName" class="form-label">Name</label>
+                                                <input type="text" class="form-control" id="firstName" placeholder=""
+                                                    value="" required>
+                                                <div class="invalid-feedback">
+                                                    Valid name is required.
+                                                </div>
+                                            </div>
+                                            <div class="col-sm-6">
+                                                <label for="lastName" class="form-label">Phone</label>
+                                                <input type="text" class="form-control" id="lastName" placeholder=""
+                                                    value="" required>
+                                                <div class="invalid-feedback">
+                                                    Valid Phone is required.
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <label for="username" class="form-label">Username</label>
+                                                <div class="input-group has-validation">
+                                                    <span class="input-group-text">@</span>
+                                                    <input type="text" class="form-control" id="username"
+                                                        placeholder="Username" required>
+                                                    <div class="invalid-feedback">
+                                                        Your username is required.
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <label for="email" class="form-label">Email <span
+                                                        class="text-muted">(Optional)</span></label>
+                                                <input type="email" class="form-control" id="email"
+                                                    placeholder="you@example.com">
+                                                <div class="invalid-feedback">
+                                                    Please enter a valid email address for shipping updates.
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <label for="address" class="form-label">Address</label>
+                                                <input type="text" class="form-control" id="address"
+                                                    placeholder="1234 Main St" required>
+                                                <div class="invalid-feedback">
+                                                    Please enter your shipping address.
+                                                </div>
+                                            </div>
+                                            <div class="col-md-5">
+                                                <label for="country" class="form-label">Country</label>
+                                                <select class="form-select" id="country" required>
+                                                    <option value="">Choose...</option>
+                                                    <option>Karachi</option>
+                                                    <option>Lahore</option>
+                                                    <option>Islamabad</option>
+                                                </select>
+                                                <div class="invalid-feedback">
+                                                    Please select a valid country.
+                                                </div>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <label for="state" class="form-label">State</label>
+                                                <select class="form-select" id="state" required>
+                                                    <option value="">Choose...</option>
+                                                    <option>Pakistan</option>
+                                                </select>
+                                                <div class="invalid-feedback">
+                                                    Please provide a valid state.
+                                                </div>
+                                            </div>
+                                            <div class="col-md-3">
+                                                <label for="zip" class="form-label">Zip</label>
+                                                <input type="text" class="form-control" id="zip" placeholder=""
+                                                    required>
+                                                <div class="invalid-feedback">
+                                                    Zip code required.
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="form-check mt-4">
+                                            <input type="checkbox" class="form-check-input me-2" id="save-info">
+                                            <label class="form-check-label text-muted fst-italic" for="save-info">Save
+                                                this information for next time</label>
+                                        </div>
+                                        <button class="btn btn-orange my-4" type="submit" id="submitBtn" onclick="sendOrderMail()">Submit Deliver
+                                            Address</button>
+                                            
+                                    </form>
+                                </div> <!-- end col left -->
+                                <div class="col-md-5 col-lg-4">
+                                    <div class="cart-totals p-4 bg-green text-white">
+                                        <h5>Summary</h5>
+                                        <hr />
+                                        <form action="#" method="get" accept-charset="utf-8">
+                                            <table class="w-100">
+                                                <tbody>
+                                                    <tr>
+                                                        <td>Subtotal</td>
+                                                        <td class="subtotal subtotaltext">00.00 PKR</td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td>Shipping</td>
+                                                        <td class="free-shipping">Free Shipping</td>
+                                                    </tr>
+                                                    <tr class="total-row">
+                                                        <td>Total</td>
+                                                        <td class="price-total subtotaltext"></td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+
+                                            <div class="mt-5">
+                                                <h5>Payment</h5>
+                                                <hr />
+
+                                                <div class="form-check mb-2">
+                                                    <input class="form-check-input me-2" type="radio"
+                                                        name="flexRadioDefault" id="flexRadioDefault1" checked>
+                                                    <label class="form-check-label" for="flexRadioDefault1">
+                                                        Cash On Delivery (COD)
+                                                    </label>
+                                                </div>
+                                                
+                                                
+                                                <div class="mt-5 pt-4">
+                                                    <button class="btn btn-orange mt-4" type="submit">Confirm
+                                                        Order</button>
+                                                </div>
+
+
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div> <!-- end col - right -->
+                            </div> <!-- row -->
+                        </div> <!-- container -->
+                    </section>
+                    <!-- cart section -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal cart + checkout -->
+
+    <!-- Modal -->
+    <div class="cm-loginModal modal fade" id="login-modal" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-scrollable">
+            <div class="modal-content bg-green">
+                <div class="modal-header bg-orange">
+                    <h1 class="modal-title fs-5 text-green" id="exampleModalLabel">Login detail</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row">
+                        <div class="col-lg-6 p-5">
+                            <div class="cm-signIn">
+                                <h5>Sign-in</h5>
+                                <hr />
+                                <form id="signInForm">
+                                    <div class="mb-3">
+                                        <label for="emailLogin" class="form-label text-white">Email address:</label>
+                                        <input type="email" class="form-control" id="emailLogin"
+                                            aria-describedby="emailHelp" placeholder="Your Email">
+                                        <small id="emailLoginError" class="error text-danger"></small>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="passwordLogin" class="form-label text-white">Password:</label>
+                                        <input type="password" class="form-control" id="passwordLogin"
+                                            placeholder="Your Password">
+                                        <small id="passwordLoginError" class="error text-danger"></small>
+                                    </div>
+                                    <button type="submit" class="btn btn-orange mt-2">Send</button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 p-5">
+                            <div class="cm-signUp">
+                                <h5>Sign-up</h5>
+                                <hr />
+                                <form id="signUpForm">
+                                    <div class="mb-3">
+                                        <label for="emailSignup" class="form-label text-white">Email address:</label>
+                                        <input type="email" class="form-control" id="emailSignup"
+                                            aria-describedby="emailHelp" placeholder="Your Email">
+                                        <small id="emailSignupError" class="error text-danger"></small>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="passwordSignup" class="form-label text-white">Password:</label>
+                                        <input type="password" class="form-control" id="passwordSignup"
+                                            placeholder="Your Password">
+                                        <small id="passwordSignupError" class="error text-danger"></small>
+                                    </div>
+                                    <button type="submit" class="btn btn-orange mt-2">Send</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Button trigger modal - cart + login -->
+    <div id="cm-cart-login" class="cm-cart-login btn-group-vertical" role="group" aria-label="Vertical button group">
+        <button type="button" class="btn btn-green position-relative rounded-0" data-bs-toggle="modal"
+            data-bs-target="#exampleModal" onclick="fetchitems()"> 
+            Cart <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cartnumber">0</span>
+        </button>
+        <button type="button" class="btn btn-orange rounded-0" data-bs-toggle="modal"
+            data-bs-target="#login-modal">Login</button>
+    </div>
+    <!-- Footer -->
+    <footer class="cm-footer bg-dark text-white py-3 text-center footer">
+        <div class="footer-content">
+            <div class="footer-logo">
+
+                <h2>Bakerz Bite</h2>
+                <p>It's a bakery and has been making delicious food for decades.</p>
+            </div>
+            <div class="footer-links">
+                <div class="footer-column">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li>About us</li>
+                        <li>Cakes</li>
+                        <li>Gifts</li>
+                        <li>FAQ</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Main Menu</h4>
+                    <ul>
+                        <li>Home</li>
+                        <li>Merchandise</li>
+                        <li>News Letter</li>
+                        <li>Mobile App</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact Us</h4>
+                    <ul>
+                        <li>info@bakerz-bite.org</li>
+                        <li>+64 958 248 966</li>
+                        <li>Social media</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-social">
+                <a href="https://www.facebook.com/" target="_blank"><img src="files/images/facebook-icon.png"
+                        alt="Facebook"></a>
+                <a href="https://www.instagram.com/" target="_blank"><img src="files/images/instagram.png"
+                        alt="Instagram"></a>
+                <a href="https://twitter.com/" target="_blank"><img src="files/images/twitter.png" alt="Twitter"></a>
+                <a href="https://www.youtube.com/" target="_blank"><img src="files/images/youtube.png"
+                        alt="YouTube"></a>
+            </div>
+
+            <!-- scroll up -->
+            <div class="cm-scroll-up">
+                <a href="#logo-block" title="Go To Top">
+                    <img src="files/images/arrow.png" width="30" height="30" class="img-flude">
+                </a>
+            </div>
+            <!-- scroll -->
+
+
+
+            <!-- whatsapp image here -->
+
+            <div id="whatsapp-chat">
+
+                <a href="https://wa.me/923332307321?text" target="_blank">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+                </a>
+            </div>
+
+            <!-- Auto-reply chatbox -->
+            <div id="auto-reply-chat">
+                <div id="auto-reply-header">
+                    Welcome to Bakerz Bite!
+                    <span id="close-chat">✖</span>
+                </div>
+                <div id="auto-reply-content">
+                    <p>Hi there! Welcome to Bakerz Bite. We are a bakery offering delicious cakes, pastries, and
+                        desserts made fresh daily.</p>
+                    <p>Feel free to ask us about our products or place an order. Click the WhatsApp button below to
+                        start chatting!</p>
+                </div>
+            </div>
+            <!-- whatsapp end here  -->
+        </div>
+        </div>
+        <br>
+        <p>&copy; 2024 Bakerz Bite - All Rights Reserved</p>
+        <!-- Scroll ticker -->
+
+        <div id="ticker"></div>
+        <div id="loadingIcon"></div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.7/dist/umd/popper.min.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>-->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+    <script type="text/javascript" src="js/loading.js"></script>
+    <script type="text/javascript" src="js/whatsapp.js"></script>
+    <script type="text/javascript" src="js/email.js"></script>
+    <script type="text/javascript" src="js/qty.js"></script>
+    <script type="text/javascript" src="js/checkout.js"></script>
+    <script type="text/javascript" src="js/filter.js"></script>
+    <script type="text/javascript" src="js/addtocard.js"></script>
+    <script src="js/fetchcart.js"></script>
+    <script src="js/sendorder.js"></script>
+</body>
+
+</html
